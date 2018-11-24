@@ -2,4 +2,4 @@
 
 image::images/jest_logo.png[Jest]
 
-image::images/react_logo.svg[React,200,200]
+image::images/react_logo.svg[React]
